@@ -72,3 +72,4 @@ Cal notar que:
 | ObtenirActualitzacions | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirActualitzacions?pIMEI=123&pClient=456&pData=202503010101&pSeguent=) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirActualitzacions%20resposta.xml)
 | ObtenirRang | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirRang?pImei=123&pEstat1=1&pEstat2=1) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirRang%20resposta.xml)
 | ObtenirMunicipis | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirMunicipis) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirMunicipis%20resposta.xml)
+| IncorporarFotoMulta | POST | [URL petició](...)|
