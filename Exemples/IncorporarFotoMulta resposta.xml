@@ -1,4 +1,4 @@
 <tRetorn xmlns="http://schemas.datacontract.org/2004/07/WcfMultesPDA">
 	<CodiRetorn>0</CodiRetorn>
-	<DescRetorn></DescRetorn>
-</tRetorn
+	<DescRetorn>Foto incorporada correctament</DescRetorn>
+</tRetorn>
