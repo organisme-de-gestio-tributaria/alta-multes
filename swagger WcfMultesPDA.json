@@ -2231,6 +2231,64 @@
 			},
 			"type": "object",
 			"format": "WcfMultesPDA.tRetorn"
+		},
+
+		"/IncorporarFotoMulta": {
+			"post": {
+				"summary": "IncorporarFotoMulta",
+				"description": "Incorpora una foto a un registre de multa associada a un conductor i expedient específics. Permet afegir fotos de suport a les sancions de trànsit.",
+				"operationId": "WcfMultesPDA.svcMultesPDA.IncorporarFotoMulta",
+				"consumes": [
+					"application/json",
+					"application/xml"
+				],
+				"produces": [
+					"application/xml"
+				],
+				"parameters": [
+					{
+						"name": "pcdclie",
+						"in": "query",
+						"description": "Codi del municipi, segons codificació ORGT: 3 dígits en format string. Exemple: '100'=Hospitalet de Llobregat. Utilitzar ObtenirMunicipis() per veure tots els valors",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"name": "pcdexpa",
+						"in": "query",
+						"description": "Número d'expedient. Juntament amb el codi del municipi, identifica la multa",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"name": "pindex",
+						"in": "query",
+						"description": "Índex de la foto (1,2 o 3) Identificacio de cada una de les fotos de la multa. La foto 1 és la principal, la 2 i 3 són fotos de suport.",
+						"required": true,
+						"type": "integer",
+						"format": "int32"
+					},
+					{
+						"name": "pfoto",
+						"in": "body",
+						"description": "Foto en format binari (Base64)",
+						"required": true,
+						"type": "string",
+						"format": "byte"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Resposta amb un objecte de tipus tRetorn amb el resultat de l'operació. \\n Un codi de retorn 0 vol dir que la foto s'ha incorporat correctament. \\n Un codi de retorn -1 vol dir que no s'ha trobat el registre de la multa. \\n Un codi de retorn negatiu diferent de -9000 és un error de base de dades. \\n Un codi de retorn -9000 és una excepció no controlada.",
+						"schema": {
+							"$ref": "#/definitions/WcfMultesPDA.tRetorn"
+						},
+						"examples": {
+							"application/xml": "<tRetorn xmlns=\"http://schemas.datacontract.org/2004/07/WcfMultesPDA\" xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\"><CodiRetorn>0</CodiRetorn><DescRetorn>Foto incorporada correctament</DescRetorn></tRetorn>"
+						}
+					}
+				}
+			}
 		}
 	}
 }

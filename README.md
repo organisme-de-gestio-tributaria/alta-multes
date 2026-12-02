@@ -40,6 +40,7 @@ El webservice ofereix les següents operacions:
 1. ObtenirActualitzacions: obté les darreres actualitzacions (a partir d'una data donada) dels fitxers mestres de suport, així com dels documents associats. Un dels fitxer mestres importants és el de conductes. Cada conducta ve identificada per un número seqüencial, que l'associa amb la norma, article, apartat, sub-apartat i número de conducta.
 1. ObtenirRang: obté un rang de números d'expedient per assignar a les multes a donar d'alta.
 1. ObtenirMunicipis: Obté el llistat complet de municipis amb el corresponent codi ORGT i el codi INE de 10 dígits.
+1. IncorporarFotoMulta: Incorporar una foto a una multa existent. Es poden incorporar un màxim de 3 fotos per multa identificant-les amb els index 1, 2 o 3. La Foto amb index 1 és la foto principal.
 1. Existeixen altres funcions però estan obsoletes
 
 ## Requisits
@@ -72,4 +73,4 @@ Cal notar que:
 | ObtenirActualitzacions | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirActualitzacions?pIMEI=123&pClient=456&pData=202503010101&pSeguent=) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirActualitzacions%20resposta.xml)
 | ObtenirRang | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirRang?pImei=123&pEstat1=1&pEstat2=1) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirRang%20resposta.xml)
 | ObtenirMunicipis | GET | [URL petició](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/ObtenirMunicipis) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/ObtenirMunicipis%20resposta.xml)
-| IncorporarFotoMulta | POST | [URL petició](...)|
+| IncorporarFotoMulta | POST | [URL](https://wsproves.orgt.diba.cat/RestMultesPDA/svcMultesPDA.svc/rest/IncorporarFotoMulta) <br> [Exemple XML petició](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/IncorporarFotoMulta%20peticio.xml) <br> [Resposta XML](https://github.com/organisme-de-gestio-tributaria/alta-multes/blob/main/Exemples/IncorporarFotoMulta%20resposta.xml)
